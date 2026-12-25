@@ -14,7 +14,7 @@
 - `Lab_Task_2(i)`: This task was about understanding basic formatting of Ms Excel
 - `Lab_Task_2(ii)`: In this task we created an excel sheet using several formulae
 
-### Snap! Programming
+### Snap Files
 - `Lab_Task_3`: Draws squares and polygons in Snap, first without and then with the repeat block.
 - `Lab_Task_4(i)`:Uses custom blocks to draw a polygon from a given number of sides and length, and to draw a flower with square petals
 - `Lab_Task_4(ii)`: Moves a sprite randomly, runs a race between two sprites using random numbers, and draws a spiral of ten squares that grow and rotate
