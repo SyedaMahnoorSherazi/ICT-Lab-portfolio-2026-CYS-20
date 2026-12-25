@@ -21,3 +21,5 @@
 - `Lab_Task_5`: Made two splits run and conducted a race among them
 - `Lab_Task_6`:Manages a library of books with add, delete, modify, and borrow features, and shows all borrowed books
 
+## Lab Notes
+Lab 7: Introduction to Git and GitHub. Created the repository, folder structure, and commits.
